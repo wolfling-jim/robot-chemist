@@ -1,0 +1,9 @@
+node_modules/
+npm-debug.log
+.DS_Store
+.env
+server.key
+server.cert
+openssl.cnf
+*.pem
+
